@@ -3,6 +3,7 @@ These overlays can be displayed on your main screen. Position and sizing are ent
 
 ## Compass
 ![Compass](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/compass.png)
+
 Shows the direction you are heading.
 
 > Bind a key to Next. You can then change the compass from a rotating or fixed needle.
@@ -31,11 +32,13 @@ The middle circle on this control will flash red when your **engine brake** is c
 
 ## Fuel Meter
 ![Fuel Meter](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/fuel1.png)
+
 An animated fuel meter. Displays expected range in miles (ATS)/kilometres (ETS2).
 
 > If you have the [dashboard](dashboard) installed, the Action C key will alternate the fuel unit in this meter.
 
 ## Scale
 ![Scale](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/scale.png)
+
 Use this to show the current game scale. There is no real reason, it's just interesting sometimes...
 > Bind a key to Next to change the alignment of the text: **Left | Centre | Right**
