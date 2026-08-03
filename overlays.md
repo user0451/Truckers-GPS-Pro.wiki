@@ -9,6 +9,8 @@ Shows the direction you are heading.
 > Bind a key to Next. You can then change the compass from a rotating or fixed needle.
 
 ## Location
+![Location](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/location.png)
+
 Where am I? Here... approximately.
 
 This control shows your current city and country/state.
@@ -16,6 +18,8 @@ This control shows your current city and country/state.
 > Bind a key to Next to change the alignment of the text: **Left | Centre | Right**
 
 ## Location Flag
+![Flag](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/flag.png)
+
 Show the national flag of the country or state you are currently visiting.
 
 ## Retarder
