@@ -4,7 +4,7 @@ These overlays can be displayed on your main screen. Position and sizing are ent
 ## Compass
 ![Compass](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/compass.png)
 
-Shows the direction you are heading.
+The compass shows the cardinal direction you are heading.
 
 > Bind a key to Next. You can then change the compass from a rotating or fixed needle.
 
@@ -14,6 +14,8 @@ Shows the direction you are heading.
 Where am I? Here... approximately.
 
 This control shows your current city and country/state.
+
+If you want to change the font, you can do so by editing the overlay.
 
 > Bind a key to Next to change the alignment of the text: **Left | Centre | Right**
 
@@ -31,13 +33,17 @@ The amount of times I've left my retarder running... This control enables you to
 
 The levels of retardation varies depending on your truck - I've seen 3 to 5. **The Retarder is only visible if your gearbox has one.**
 
+If you take manual control of your retarder when driving, this control will help you manage it.
+
 ### A bonus
-The middle circle on this control will flash red when your **engine brake** is currently active. 
+The middle circle on this control will flash red when you have manually activated your **engine brake**. 
 
 ## Fuel Meter
 ![Fuel Meter](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/fuel1.png)
 
-An animated fuel meter. Displays the expected range in miles (ATS) or kilometres (ETS2).
+An animated fuel meter. Displays the expected range in miles (ATS) or kilometres (ETS2). It turns red at 20% and blinks at 10% of remaining fuel. If it blinks at you, you really need to stop very soon...
+
+Watching it fill up it quite satisfying!
 
 > If you have the [dashboard](dashboard) installed, the Action B key will alternate the fuel unit in this meter.
 
