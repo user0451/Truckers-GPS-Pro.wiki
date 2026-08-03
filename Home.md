@@ -1,6 +1,6 @@
 ## Welcome to the Truckers-GPS-Pro wiki
 
-* [Dashboard](url)
-* [Overlays](url)
+* [Dashboard](dashboard)
+* [Overlays](overlays)
 
 
