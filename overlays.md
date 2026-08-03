@@ -39,11 +39,9 @@ If you take manual control of your retarder when driving, this control will help
 The middle circle on this control will flash red when you have manually activated your **engine brake**. 
 
 ## Fuel Meter
-![Fuel Meter](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/fuel1.png)
+![Fuel Meter](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/fuel.gif)
 
 An animated fuel meter. Displays the expected range in miles (ATS) or kilometres (ETS2). It turns red at 20% and blinks at 10% of remaining fuel. If it blinks at you, you really need to stop very soon...
-
-Watching it fill up it quite satisfying!
 
 > If you have the [dashboard](dashboard) installed, the Action B key will alternate the fuel unit in this meter.
 
