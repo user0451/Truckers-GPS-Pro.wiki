@@ -1,0 +1,1 @@
+[Latest Release](https://github.com/user0451/Truckers-GPS-Pro/releases/latest)
