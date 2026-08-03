@@ -29,7 +29,7 @@ The amount of times I've left my retarder running... This control enables you to
 - total levels of Retardation
 - Current level of Retardation
 
-The levels of retardation varies depending on your truck - I've seen 3 to 5. The Retarder only shows if your gearbox has one.
+The levels of retardation varies depending on your truck - I've seen 3 to 5. **The Retarder is only visible if your gearbox has one.**
 
 ### A bonus
 The middle circle on this control will flash red when your **engine brake** is currently active. 
@@ -37,7 +37,7 @@ The middle circle on this control will flash red when your **engine brake** is c
 ## Fuel Meter
 ![Fuel Meter](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/fuel1.png)
 
-An animated fuel meter. Displays expected range in miles (ATS)/kilometres (ETS2).
+An animated fuel meter. Displays the expected range in miles (ATS) or kilometres (ETS2).
 
 > If you have the [dashboard](dashboard) installed, the Action B key will alternate the fuel unit in this meter.
 
