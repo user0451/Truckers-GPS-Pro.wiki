@@ -1,5 +1,7 @@
-# Overlays
+# ETS2 & ATS Overlays
 These overlays can be displayed on your main screen. Position and sizing are entirely your choice using the Simhub Overlay Control. All overlays have transparent backgrounds.
+
+In Edit Layout mode, click the settings icon on an overlay to override controls to add shortcut keys when required.
 
 ## Compass
 ![Compass](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/compass.gif)
