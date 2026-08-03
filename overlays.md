@@ -35,7 +35,7 @@ The middle circle on this control will flash red when your **engine brake** is c
 
 An animated fuel meter. Displays expected range in miles (ATS)/kilometres (ETS2).
 
-> If you have the [dashboard](dashboard) installed, the Action C key will alternate the fuel unit in this meter.
+> If you have the [dashboard](dashboard) installed, the Action B key will alternate the fuel unit in this meter.
 
 ## Scale
 ![Scale](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/scale.png)
