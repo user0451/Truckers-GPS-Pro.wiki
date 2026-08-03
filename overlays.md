@@ -25,7 +25,7 @@ If you want to change the font, you can do so by editing the overlay.
 Show the national flag of the country or state you are currently visiting.
 
 ## Retarder
-![retarder](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/retarder.png)
+![retarder](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/retarder.gif)
 
 The amount of times I've left my retarder running... This control enables you to see:
 - total levels of Retardation
