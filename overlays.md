@@ -1,0 +1,41 @@
+# Overlays
+These overlays can be displayed on your main screen. Position and sizing are entirely your choice using the Simhub Overlay Control
+
+## Compass
+![Compass](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/compass.png)
+Shows the direction you are heading.
+
+> Bind a key to Next. You can then change the compass from a rotating or fixed needle.
+
+## Location
+Where am I? Here... approximately.
+
+This control shows your current city and country/state.
+
+> Bind a key to Next to change the alignment of the text: **Left | Centre | Right**
+
+## Location Flag
+Show the national flag of the country or state you are currently visiting.
+
+## Retarder
+![retarder](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/retarder.png)
+
+The amount of times I've left my retarder running... This control enables you to see:
+- total levels of Retardation
+- Current level of Retardation
+
+The levels of retardation varies depending on your truck - I've seen 3 to 5. The Retarder only shows if your gearbox has one.
+
+### A bonus
+The middle circle on this control will flash red when your **engine brake** is currently active. 
+
+## Fuel Meter
+![Fuel Meter](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/fuel1.png)
+An animated fuel meter. Displays expected range in miles (ATS)/kilometres (ETS2).
+
+> If you have the [dashboard](dashboard) installed, the Action C key will alternate the fuel unit in this meter.
+
+## Scale
+![Scale](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/scale.png)
+Use this to show the current game scale. There is no real reason, it's just interesting sometimes...
+> Bind a key to Next to change the alignment of the text: **Left | Centre | Right**
