@@ -1,5 +1,5 @@
 # Overlays
-These overlays can be displayed on your main screen. Position and sizing are entirely your choice using the Simhub Overlay Control
+These overlays can be displayed on your main screen. Position and sizing are entirely your choice using the Simhub Overlay Control. All overlays have transparent backgrounds.
 
 ## Compass
 ![Compass](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/compass.png)
