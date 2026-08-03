@@ -2,14 +2,14 @@
 These overlays can be displayed on your main screen. Position and sizing are entirely your choice using the Simhub Overlay Control. All overlays have transparent backgrounds.
 
 ## Compass
-![Compass](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/compass.png)
+![Compass](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/compass.gif)
 
 The compass shows the cardinal direction you are heading.
 
 > Bind a key to Next. You can then change the compass from a rotating or fixed needle.
 
 ## Location
-![Location](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/location.png)
+![Location](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/location.gif)
 
 Where am I? Here... approximately.
 
@@ -20,7 +20,7 @@ If you want to change the font, you can do so by editing the overlay.
 > Bind a key to Next to change the alignment of the text: **Left | Centre | Right**
 
 ## Location Flag
-![Flag](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/flag.png)
+![Flag](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/flag.gif)
 
 Show the national flag of the country or state you are currently visiting.
 
@@ -41,12 +41,12 @@ The middle circle on this control will flash red when you have manually activate
 ## Fuel Meter
 ![Fuel Meter](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/fuel.gif)
 
-An animated fuel meter. Displays the expected range in miles (ATS) or kilometres (ETS2). It turns red at 20% and blinks at 10% of remaining fuel. If it blinks at you, you really need to stop very soon...
+It has to go up to go down! An animated fuel meter showing your fuel level. It displays the expected range in miles (ATS) or kilometres (ETS2). It turns red at 20% and blinks at 10% of remaining fuel. If it blinks at you, you really need to stop very soon...
 
 > If you have the [dashboard](dashboard) installed, the Action B key will alternate the fuel unit in this meter.
 
 ## Scale
-![Scale](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/scale.png)
+![Scale](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/scale.gif)
 
 Use this to show the current game scale. There is no real reason, it's just interesting sometimes...
 > Bind a key to Next to change the alignment of the text: **Left | Centre | Right**
