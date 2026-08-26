@@ -10,6 +10,8 @@ The compass shows the cardinal direction you are heading.
 
 > Bind a key to Next. You can then change the compass from a rotating or fixed needle.
 
+> [Coming Soon!](https://github.com/user0451/Truckers-GPS-Pro/blob/master/compass.md)
+ 
 ## Location
 ![Location](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/location.gif)
 
