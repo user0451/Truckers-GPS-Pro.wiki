@@ -36,6 +36,8 @@ In SimHub, open the editor for Truckers GPS Pro dashboard. View the **Dashboard 
 
 So clearly, if you want to use a custom map, you simply press the edit button next to each variable, set `useCustomMap` to `true` and provide the URL of your custom map in `customMapUrl`.
 
+<img src=https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/simhub_db_var1.png width=350 />
+
 > ***SAVE the dashboard before exiting the editor to apply your changes.***
 
 #### Setting up Truck Dash
