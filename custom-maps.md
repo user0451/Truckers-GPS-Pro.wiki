@@ -49,7 +49,7 @@ Three clicks later (hide the info panel, hide the truck commands and full screen
 
 ![truckdash-custom](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/TruckDash2.png)
 
-I've set a waypoint on the map for demonstration. The map can be zoomed as you like, displayed top down or in 3D view. You can change the colour or the waypoint line and or move its buttons around to suit your preference, in its settings page, which shows when it is not in full-screen mode.
+I've set a waypoint on the map for demonstration. The map can be zoomed as you like, displayed top down or in 3D view. You can change the colour or the waypoint line or move its buttons around to suit your preference. Use its settings page, which shows when the map is not in full-screen mode.
 
 Truck Dash have done an amazing job in making the map interface highly customizable and user-friendly. 
 
@@ -63,4 +63,4 @@ When you **start** a job in game, data about your job source and destination is 
 Use Truck Dash to add waypoints to its map manually when you need a detour or a rest stop, or when you are picking up a job. During a job or journey, the route will adjust as you add rest stops or other waypoints.
 
 ### Summary
-My example is Truck Dash, fully integrated with Truckers GPS Pro, providing a seamless navigation experience for your ETS2/ATS adventures. But you can use any map you like, as long as it has an URL.
+My example is using the map from Truck Dash to provide a seamless navigation experience for your ETS2/ATS adventures. But you can use any map you like, as long as it has an URL.
