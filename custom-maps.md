@@ -62,7 +62,7 @@ When you set a manual waypoint in game (a rest stop for example, or a pin to a j
 
 When you **start** a job in game, data about your job source and destination is at this point available to external apps, and when used with your current location, the application can do what it will, in this case plan a route for you.
 
-Use Truck Dash to add waypoints to its map manually when you need a detour or a rest stop, or when you are picking up a job. During a job or journey, the route will adjust as you add rest stops or other waypoints.
+Use Truck Dash to add waypoints to its map manually when you need a detour or a rest stop. Press the 'Find nearby' button and search for the company name when you are picking up a job and you can simply click on the link provided to create the pickup waypoint - brilliant! During a job or journey, the route will adjust as you add rest stops or other waypoints.
 
 ### Summary
 My example is using the map from Truck Dash to provide a seamless navigation experience for your ETS2/ATS adventures. But you can use any map you like, as long as it has an URL.
