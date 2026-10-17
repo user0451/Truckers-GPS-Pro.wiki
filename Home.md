@@ -5,4 +5,5 @@
 
 
 ### Simhub
+* [Use Custom Map](custom-maps)
 * [Update Truck Maps](simhub-update-maps)
