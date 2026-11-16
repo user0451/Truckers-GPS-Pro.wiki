@@ -47,7 +47,7 @@ This is how the map starts up:
 
 ![truckdash](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/TruckDash1.png)
 
-Three clicks later (hide the info panel, hide the truck commands and full screen the map), we get this:
+A few clicks later (hide the info panel, hide the truck commands and full screen the map), we get this:
 
 ![truckdash-custom](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/TruckDash2.png)
 
@@ -58,11 +58,11 @@ Truck Dash have done an amazing job in making the map interface highly customiza
 So when you accept a job in game, the route will show on your map automatically.
 
 #### In-game waypoints
-When you set a manual waypoint in game (a rest stop for example, or a pin to a job pickup), no external app is able to grab that data. It is just not currently exposed to external applications.
+Truck dash will always add your waypoints to the map automatically when you accept a job. It now also tries to figure out any other waypoints you may set in-game (ie, picking up a job) and will ask you to confirm if unsure.
 
-When you **start** a job in game, data about your job source and destination is at this point available to external apps, and when used with your current location, the application can do what it will, in this case plan a route for you.
-
-Use Truck Dash to add waypoints to its map manually when you need a detour or a rest stop. Press the 'Find nearby' button and search for the company name when you are picking up a job and you can simply click on the link provided to create the pickup waypoint - brilliant! During a job or journey, the route will adjust as you add rest stops or other waypoints.
+Use Truck Dash to add waypoints to its map manually when you need a detour or a rest stop. During a job or journey, the route will adjust as you add rest stops or other waypoints. It tries to make it really easy for you.
 
 ### Summary
-My example is using the map from Truck Dash to provide a seamless navigation experience for your ETS2/ATS adventures. But you can use any map you like, as long as it has an URL.
+My example is using the map from Truck Dash to provide a seamless navigation experience for your ETS2/ATS adventures. The Truck Dash project is just great; I can't recommend it highly enough. 
+
+You can use **any** trucking map you like in Truckers GPS Pro however, as long as it has an URL.
