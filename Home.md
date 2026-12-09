@@ -1,9 +1,8 @@
 ## Welcome to the Truckers-GPS-Pro wiki
 
-* [Dashboard](dashboard)
 * [Overlays](overlays)
-
+* [Trucks, Coaches and Automobiles](Trucks,-Coaches-and-Cars)
 
 ### Simhub
-* [Use Custom Map](custom-maps)
+* [Use Custom Maps](custom-maps)
 * [Update Truck Maps](simhub-update-maps)
