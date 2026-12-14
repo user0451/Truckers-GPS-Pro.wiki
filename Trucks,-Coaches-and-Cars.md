@@ -38,7 +38,7 @@ The information available is a tad limited; there is no stage distance available
 
 ![We're late again...](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/busLateAgain.png)
 
-Arriving late happens; I like that it's hard to reach some stops within the allotted time. My tip for helping you get to to destination on time if you want one, is to consider the game scale you are currently driving in:
+Arriving late happens; I like that it's hard to reach some stops within the allotted time. My tip for helping you get to the destination on time if you want one, is to consider the game scale you are currently driving in:
  
 - 1:19 zone, the clock is running at roughly **3 seconds** of real time per in game minute
 - 1:3 zone, the clock is now **20 seconds** of real time per in game minute
@@ -53,7 +53,7 @@ Notes:
 - 1:19 is the scale for Europe; the UK currently uses 1:14
 - The 1:3 scale is mostly used in cities
 
-![We're late again...](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/busAboutToBeLate.png)
+![We're about to be late again...](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/busAboutToBeLate.png)
 
 ## Summary
 - Package images for car jobs will be added at some point in the future.
