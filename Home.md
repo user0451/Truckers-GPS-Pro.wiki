@@ -2,7 +2,9 @@
 
 * [Overlays](overlays)
 * [Trucks, Coaches and Automobiles](Trucks,-Coaches-and-Cars)
+* [Use Custom Maps](custom-maps)
+* [User Settings](User-Settings)
+* [Updating Truckers GPS Pro](Truckers-GPS-Pro-Updates)
 
 ### Simhub
-* [Use Custom Maps](custom-maps)
 * [Update Truck Maps](simhub-update-maps)
