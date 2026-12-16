@@ -9,7 +9,7 @@ Let's say you edit some element of Truckers GPS Pro to customise the dashboard t
 
 There is a way to have your cake and eat it!
 
-1. use the [dashboard settings]() instead of `dashboard variables`. The settings persist across version changes
+1. use the [dashboard settings](User-Settings) instead of `dashboard variables`. The settings persist across version changes
 2. DO NOT download new versions of the dashboard! You can download the newer data files instead and add them to your customised version of dashboard. These are `cityData.js` and `servicePoints.js` found on the [main repository page](https://github.com/user0451/Truckers-GPS-Pro). Download both, edit Truckers GPS Pro and select `Dashboard -> open javascript extensions folder...`. Replace the files with newer versions.
 
 So if you do not want UI updates and changes, there is a solution. You can also use the data to create an entirely different dashboard.
