@@ -12,4 +12,4 @@ Customise Truckers GPS Pro as you like and these settings will persist after any
 
 Settings will be applied live as you make changes if the dashboard is open, so no need to reload the dashboard.
 
-`Settings` will override `dashboard variables`. Edit the dashboard, then select `Dashboard Variables`; these can be used instead of this Settings screen, if you prefer to not set up a device and manually start your dashboards for example `SimHub -> Dash Studio -> Dashboards -> click on dashboard`. Remember, your changes will be lost when updating the dashboard. 
+`Settings` will override `dashboard variables`. If you prefer to not set up a device and manually start your dashboards for example `SimHub -> Dash Studio -> Dashboards -> click on dashboard`, you can edit the dashboard, then select `Dashboard Variables` - these can be used instead of this Settings screen. Remember, your changes will be lost when updating the dashboard using this method.
