@@ -1,4 +1,4 @@
-> From v1.63
+> From v1.62.2
 
 Truckers GPS Pro knows which vehicle you are driving and the dashboard will change depending on your current vehicle type.
 
