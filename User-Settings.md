@@ -6,7 +6,7 @@ Truckers GPS Pro has a new SimHub settings page.
 
 ![SimHub Devices](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/settings_simhubDevices.png)
 
-Customise Truckers GPS Pro as you like and these settings will persist after any Truckers GPS Pro updates.
+Customise Truckers GPS Pro as you like and these settings will persist after any [Truckers GPS Pro updates](Truckers-GPS-Pro-Updates).
 
 ![SimHub Devices](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/settings.png)
 
