@@ -26,7 +26,10 @@ After installing and setting up Truck Dash, you need to launch it and make sure 
 >Set Truck Dash up as you like, but ***untick** "Open the dashboard in my browser when Truck Dash starts."*, so you do not get multiple map windows open.
 
 #### Editing Truckers GPS Pro
-In SimHub, open the editor for Truckers GPS Pro dashboard. View the **Dashboard Variables**:
+
+> ***The easiest and recommended method is to use the newer [settings screen](User-Settings) instead of the method described below***
+
+Otherwise, in SimHub, open the editor for Truckers GPS Pro dashboard. View the **Dashboard Variables**:
 
 | Variable | value | result |
 |----------|-------|--------|
