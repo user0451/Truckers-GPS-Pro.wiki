@@ -13,7 +13,7 @@ The compass shows the direction you are heading. Very useful when you don't use 
 
 > Bind a key to Next. You can then switch between the three compass displays; rotating needle, fixed needle or flat.
 
-## Retarder
+## Advanced Braking Dial
 ![retarder](https://github.com/user0451/Truckers-GPS-Pro/blob/master/media/retarder.gif)
 
 The amount of times I've left my retarder running... This control enables you to see:
