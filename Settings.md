@@ -1,5 +1,3 @@
-
-## New User Options page
 Truckers GPS Pro has a new SimHub settings page.
 
 > **This is only available in SimHub if you have set up a screen as a Device to display your dashboards.**
